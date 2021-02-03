@@ -1,7 +1,8 @@
 # Menu
 
-* H3Net API
-  * Coming soon...
+* [H3Net API](H3Net-Api)
+  * [H3Index](H3Net-Api-H3Index)
+  * More coming soon...
 * [Uber API](Uber-Api)
   * [Indexing functions](Uber-Api-Indexing)
   * [Index Inspection Functions](Uber-Api-Index-Inspection)
