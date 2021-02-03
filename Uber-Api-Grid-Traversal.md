@@ -62,10 +62,7 @@ k-rings produces indices within k distance of the origin index.
 k-ring 0 is defined as the origin index, k-ring 1 is defined
 as k-ring 0 and all neighboring indices, and so on.
 
-Output is placed in the provided List&lt;H3Index&gt;/List&lt;int&gt;
-in no particular order, though index[i] of each list will provide data
-matching to the specified H3Index/distance. Elements of the output
-array may be left zero, as can happen when crossing a pentagon.
+Output is placed in the provided List&lt;H3Index&gt;/List&lt;int&gt; in no particular order, though index[i] of each list will provide data matching to the specified H3Index/distance. Elements of the output array may be left zero, as can happen when crossing a pentagon.
 
 ### KRingDistances Parameters
 
@@ -84,15 +81,11 @@ int Api.HexRange(H3Index origin, int k, out List<H3Index> outHex)
 
 ### HexRange Summary
 
-HexRange produces indexes within k distance of the origin index.
-Output behavior is undefined when one of the indexes returned by
-this function is a pentagon or is in the pentagon distortion area.
+HexRange produces indexes within k distance of the origin index. Output behavior is undefined when one of the indexes returned by this function is a pentagon or is in the pentagon distortion area.
 
-k-ring 0 is defined as the origin index, k-ring 1 is defined as
-k-ring 0 and all neighboring indexes, and so on.
+k-ring 0 is defined as the origin index, k-ring 1 is defined as k-ring 0 and all neighboring indexes, and so on.
 
-Output is placed in the List&lt;H3Index&gt; in order of increasing
-distance from the origin.
+Output is placed in the List&lt;H3Index&gt; in order of increasing distance from the origin.
 
 ### HexRange Parameters
 

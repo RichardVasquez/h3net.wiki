@@ -1,17 +1,19 @@
 # H3Index
 
-An H3Index is, internally, a 64 bit unsigned long integer. A breakdown of the bits can be found at [https://h3geo.org/docs/core-library/h3indexing].
+An H3Index is, internally, a readonly 64 bit unsigned long integer wrapped in a readonly struct that has a handful of derivable properties. A breakdown of the bits can be found at [https://h3geo.org/docs/core-library/h3indexing].
 
-H3Index in H3Net is a readonly struct, so modifications to the value msut be done via assignment.
+Being a readonly type, its value can only be changed via assignment.  There are direct mutater assignments available, as well as a fluid interface for chaining assignments together.
 
-_Example:_
+_Examples:_
+
+Constructor plus assignment
 
 ```c#
 H3Index h3 = new H3Index();
 h3 = h3.SetResolution(12);
 ```
 
-This also allows for a fluid interface, which means methods can be chained together like so:
+Constructor with fluid assignment
 
 ```c#
 H3Index h3 = new H3Index().SetResolution(12);
@@ -61,11 +63,11 @@ The following methods are attached and available to an H3Index. Using a function
 * Tuple&lt;int, List&lt;H3Index&gt;&gt; **HexRange(int k)** - Item1 of the tuple being 0 means it worked correctly. Item2 of the tuple will have a list of H3Index cells within k distance.
 * Tuple&lt;int, List&lt;H3Index&gt;&gt; **HexRing(int k)** - Item1 of the tuple being 0 means it worked correctly. Item2 Will be the H3Index cells that make up the hollow "ring" of heagons k distance away from the origin cell.
 * Tuple&lt;int, List&lt;H3Index&gt;&gt; **LineTo(H3Index destination)** - Item1 of the tuple being 0 means it worked correctly.  Item2 returns a "line" of connecting cells from the origin to the destination.
-* int **LineSize(H3Index destination) - Returns how many cells the line connecting from the origin to the destination will be.
-* int **DistanceTo(H3Index destination) - If the distance is not too far, or there's no pentagon to cross, this will determine how far away another cell is.
+* int **LineSize(H3Index destination)** - Returns how many cells the line connecting from the origin to the destination will be.
+* int **DistanceTo(H3Index destination)** - If the distance is not too far, or there's no pentagon to cross, this will determine how far away another cell is.
 * Tuple&lt;int, CoordIj&gt; **ToLocalIjExperimental(H3Index h3)** - This provides the CoordIj location of the h3 Index in relation to the origin cell being used as a reference point.
 * H3Index **ToParent(int res)** - Returns a courser resolution (res) cell that this cell is "under".
-* List&lt;H3Index&gt; ToChildren(int res)** - Returns the collection of finer resolution (res) cells that are "under" the origin cell.
+* List&lt;H3Index&gt; **ToChildren(int res)** - Returns the collection of finer resolution (res) cells that are "under" the origin cell.
 * long **MaxH3ToChildrenSize(int res)** - Returns the amount of children that will result from ToChildren().
 * H3Index **ToCenterChild(int res)** - Returns the center child of the given hexagon at the specified resolution
 
