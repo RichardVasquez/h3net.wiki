@@ -3,7 +3,7 @@
 There are a large amount of data types available within the
 H3Net library, but these are the primary ones you'll be using.
 
-* [H3Index](H3Net-Api)
+* [H3Index](H3Net-Api-H3Index)
 * CoordIj
 * GeoBoundary
 * GeoCoord
