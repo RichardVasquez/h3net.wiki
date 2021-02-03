@@ -49,20 +49,33 @@ The following methods are attached and available to an H3Index. Using a function
 
 ### Cell mode methods
 
-* decimal CellAreaKm2() - Exact area of a specific cell in square kilometers
-* decimal CellAreaM2() - Exact area of a specific cell in square meters
-* decimal CellAreaRads2() - Exact area of a specific cell in square radians
-* bool IsBeighborTo(H3Index cell) - indicates if the cell parameter is a neighbor sharing an edge
-* H3Index UniDirectionalEdgeTo(H3Index neighbor) - Returns a Unidirectional edge that goes from the originating cell to the neighbor cell.
-* H3Index[] GetUniEdgesFromCell() - Returns an array of edges originating from the cell to all of its neighbors.
+* decimal **CellAreaKm2()** - Exact area of a specific cell in square kilometers
+* decimal **CellAreaM2()** - Exact area of a specific cell in square meters
+* decimal **CellAreaRads2()** - Exact area of a specific cell in square radians
+* bool **IsBeighborTo(H3Index cell)** - indicates if the cell parameter is a neighbor sharing an edge
+* H3Index **UniDirectionalEdgeTo(H3Index neighbor)** - Returns a Unidirectional edge that goes from the originating cell to the neighbor cell.
+* H3Index[] **GetUniEdgesFromCell()** - Returns an array of edges originating from the cell to all of its neighbors.
+* GeoBoundary **ToGeoBoundary()** - Returns a GeoBoundary that contains the vertices that make up the cell.  As a cell may overlap more than one face, there exists the possibility that additional vertices will be added between the main corner points of a pentagon or hexagon.
+* List&lt;H3Index&gt; **KRing(int k)** - Generates a ring of hexagons that is k radius away from the cell, with a k value of 0 indicating only the origin cell.
+* Dictionary&lt;H3Index, int&gt; **KRingDistances(int k)** - Returns a dictionary of cells within k distance, with the KeyValuePair being an H3Index cell in range, and the value being its distance from the origin.
+* Tuple&lt;int, List&lt;H3Index&gt;&gt; **HexRange(int k)** - Item1 of the tuple being 0 means it worked correctly. Item2 of the tuple will have a list of H3Index cells within k distance.
+* Tuple&lt;int, List&lt;H3Index&gt;&gt; **HexRing(int k)** - Item1 of the tuple being 0 means it worked correctly. Item2 Will be the H3Index cells that make up the hollow "ring" of heagons k distance away from the origin cell.
+* Tuple&lt;int, List&lt;H3Index&gt;&gt; **LineTo(H3Index destination)** - Item1 of the tuple being 0 means it worked correctly.  Item2 returns a "line" of connecting cells from the origin to the destination.
+* int **LineSize(H3Index destination) - Returns how many cells the line connecting from the origin to the destination will be.
+* int **DistanceTo(H3Index destination) - If the distance is not too far, or there's no pentagon to cross, this will determine how far away another cell is.
+* Tuple&lt;int, CoordIj&gt; **ToLocalIjExperimental(H3Index h3)** - This provides the CoordIj location of the h3 Index in relation to the origin cell being used as a reference point.
+* H3Index **ToParent(int res)** - Returns a courser resolution (res) cell that this cell is "under".
+* List&lt;H3Index&gt; ToChildren(int res)** - Returns the collection of finer resolution (res) cells that are "under" the origin cell.
+* long **MaxH3ToChildrenSize(int res)** - Returns the amount of children that will result from ToChildren().
+* H3Index **ToCenterChild(int res)** - Returns the center child of the given hexagon at the specified resolution
 
 ### Edge mode methods
 
-* decimal EdgeLengthKM() - Exact length of a unidirectional edge in kilometers
-* decimal EdgeLengthM() - Exact length of a unidirectional edge in meters
-* decimal EdgeLengthRads() - Exact length of a uniderectional edge in radians
-* bool IsValidUniEdge() - Indicates if the unidirectional edge is valid
-* H3Index OriginFromUniDirectionalEdge() - Returns the originating cell of an edge
-* H3Index DestinationFromUniDirectionalEdge() - Returns the destination cell of an edge
-* Tuple&lt;H3Index, H3Index&gt; GetH3IndexesFromUniEdge() - Returns a tuple containing the orgin cell and the destination cell
-* GeoBoundary UniEdgeToGeoBoundary() - Provides the coordinates that define the edge
+* decimal **EdgeLengthKM()** - Exact length of a unidirectional edge in kilometers
+* decimal **EdgeLengthM()** - Exact length of a unidirectional edge in meters
+* decimal **EdgeLengthRads()** - Exact length of a uniderectional edge in radians
+* bool **IsValidUniEdge()** - Indicates if the unidirectional edge is valid
+* H3Index **OriginFromUniDirectionalEdge()** - Returns the originating cell of an edge
+* H3Index **DestinationFromUniDirectionalEdge()** - Returns the destination cell of an edge
+* Tuple&lt;H3Index, H3Index&gt; **GetH3IndexesFromUniEdge()** - Returns a tuple containing the orgin cell and the destination cell
+* GeoBoundary **UniEdgeToGeoBoundary()** - Provides the coordinates that define the edge
