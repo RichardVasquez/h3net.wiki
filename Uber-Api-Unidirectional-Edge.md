@@ -141,7 +141,3 @@ Provides the coordinates defining the unidirectional edge.
 |------|------|-------------|
 |edge|H3Lib.H3Index|Edge to find coordinates of|
 |gb|**out** H3Lib.GeoBoundary|The geoboundary that defines the edge in terms of vertices|
-
-<hr>
-
-[Return to Uber API Table of Contents](Uber-Api.md)

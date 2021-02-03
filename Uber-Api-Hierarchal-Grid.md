@@ -131,7 +131,3 @@ Returns the size of the array needed by uncompact.
 |------|------|-------------|
 |compacted|H3Lib.H3Index|Cell to uncompact|
 |r|int|Resolution to uncompact to|
-
-<hr>
-
-[Return to Uber API Table of Contents](Uber-Api.md)

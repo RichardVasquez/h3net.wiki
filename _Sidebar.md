@@ -2,11 +2,11 @@
 
 * H3Net API
   * Coming soon...
-* [Uber API](Uber-Api.md)
-  * [Indexing functions](Uber-Api-Indexing.md)
-  * [Index Inspection Functions](Uber-Api-Index-Inspection.md)
-  * [Grid Traversal Functions](Uber-Api-Grid-Traversal.md)
-  * [Hierarchal Grid Functions](Uber-Api-Hierarchical-Grid.md)
-  * [Region Functions](Uber-Api-Region.md)
-  * [Unidirectional Edge Functions](Uber-Api-Unidirectional-Edge.md)
-  * [Miscellaneous H3 Functions](Uber-Api-Miscellaneous-H3.md)
+* [Uber API](Uber-Api)
+  * [Indexing functions](Uber-Api-Indexing)
+  * [Index Inspection Functions](Uber-Api-Index-Inspection)
+  * [Grid Traversal Functions](Uber-Api-Grid-Traversal)
+  * [Hierarchal Grid Functions](Uber-Api-Hierarchical-Grid)
+  * [Region Functions](Uber-Api-Region)
+  * [Unidirectional Edge Functions](Uber-Api-Unidirectional-Edge)
+  * [Miscellaneous H3 Functions](Uber-Api-Miscellaneous-H3)

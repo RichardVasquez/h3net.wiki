@@ -60,7 +60,3 @@ assigned variable.  The preferred method would be ToGeoBoundary().
 |------|------|-------------|
 | h3 | H3Lib.H3Index | The H3Index to find the GeoBoundary of |
 | g  | **out** H3Lib.GeoBoundary | The GeoBoundary defining the vertices of the H3Index cell |
-
-<hr>
-
-[Return to Uber API Table of Contents](Uber-Api.md)

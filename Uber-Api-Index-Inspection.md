@@ -160,7 +160,3 @@ index may intersect.
 | Name | Type | Description |
 |------|------|-------------|
 | h3 | H3Lib.H3Index | H3Index cell being examined |
-
-<hr>
-
-[Return to Uber API Table of Contents](Uber-Api.md)

@@ -313,7 +313,3 @@ Gives the "great circle" or "haversine" distance between pairs of GeoCoord point
 |------|------|-------------|
 |a|H3Lib.GeoCoord|Point A|
 |b|H3Lib.GeoCoord|Point B|
-
-<hr>
-
-[Return to Uber API Table of Contents](Uber-Api.md)

@@ -18,29 +18,29 @@ then recast back to decimal are not guaranteed to maintain correctness.
 
 ## Contents
 
-[Indexing functions](Uber-Api-Indexing.md) - These functions are used for
+[Indexing functions](Uber-Api-Indexing) - These functions are used for
 finding the H3 index containing coordinates, and for finding the center
 and boundary of H3 indexes.
 
-[Index Inspection Functions](Uber-Api-Index-Inspection.md) - These
+[Index Inspection Functions](Uber-Api-Index-Inspection) - These
 functions provide metadata about an H3 index, such as its resolution or
 base cell, and provide utilities for converting into and out of the 64-bit
 representation of an H3 index.
 
-[Grid Traversal Functions](Uber-Api-Grid-Traversal.md) - Grid traversal
+[Grid Traversal Functions](Uber-Api-Grid-Traversal) - Grid traversal
 allows finding cells in the vicinity of an origin cell, and determining
 how to traverse the grid from one cell to another.
 
-[Hierarchal Grid Functions](Uber-Api-Hierarchical-Grid.md) - These
+[Hierarchal Grid Functions](Uber-Api-Hierarchical-Grid) - These
 functions permit moving between resolutions in the H3 grid system. The
 functions produce parent (coarser) or children (finer) cells.
 
-[Region Functions](Uber-Api-Region.md) - These functions convert H3
+[Region Functions](Uber-Api-Region) - These functions convert H3
 indexes to and from polygonal areas.
 
-[Unidirectional Edge Functions](Uber-Api-Unidirectional-Edge.md) -
+[Unidirectional Edge Functions](Uber-Api-Unidirectional-Edge) -
 Unidirectional edges allow encoding the directed edge from one cell
 to a neighboring cell.
 
-[Miscellaneous H3 Functions](Uber-Api-Miscellaneous-H3.md) - These
+[Miscellaneous H3 Functions](Uber-Api-Miscellaneous-H3) - These
 functions include descriptions of the H3 grid system.

@@ -79,7 +79,3 @@ to the input polygon struct.
 | Name | Type | Description |
 |------|------|-------------|
 |polygon|LinkedGeoPolygon|Polygon to clear|
-
-<hr>
-
-[Return to Uber API Table of Contents](Uber-Api.md)
