@@ -2,6 +2,7 @@
 
 * [H3Net API](H3Net-Api)
   * [H3Index](H3Net-Api-H3Index)
+  * [Cheatsheet](H3Net-Api-Cheatsheet)
   * More coming soon...
 * [Uber API](Uber-Api)
   * [Indexing functions](Uber-Api-Indexing)
